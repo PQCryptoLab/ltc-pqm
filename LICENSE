@@ -1,0 +1,123 @@
+PQCryptoLab Research and Non-Commercial License (PRNCL)
+Version 1.0 – December 28, 2026
+
+Copyright © 2026 Ganyecz Gabor.
+PQCryptoLab – Project and research identity.
+Contact: ganyecz6@gmail.com
+
+All rights reserved.
+
+1. DEFINITIONS
+
+"Software" means the source code, object code, scripts, technical implementations, and accompanying materials distributed under this License.
+
+"Original Work" means the Software as originally published by PQCryptoLab.
+
+"Derivative Work" means any modification, adaptation, extension, translation, or other work based upon or incorporating a substantial portion of the Original Work.
+
+"Licensor" means Ganyecz Gabor, the copyright holder of the Original Work, publishing and maintaining the project under the PQCryptoLab name, or a rights holder expressly authorized by him in writing.
+
+"Commercial Use" means any use of the Software or a Derivative Work that is intended to generate, support, or provide a direct or indirect commercial, financial, organizational, or competitive advantage. Commercial Use includes, but is not limited to:
+- Selling, licensing, or distributing the Software or a Derivative Work for payment.
+- Incorporating the Software into a paid product, platform, service, or commercial solution.
+- Providing paid consulting, implementation, hosting, support, or other services based on the Software.
+- Using the Software to support a commercial enterprise or business operation, even where the Software itself is provided free of charge.
+- Using the Software to obtain a competitive or other material business advantage.
+
+2. GRANT OF NON-COMMERCIAL RIGHTS
+
+Subject to compliance with this License, the Licensor grants you a worldwide, non-exclusive, royalty-free, revocable license to:
+- Access and download the Software.
+- Study, inspect, and evaluate the source code.
+- Run and test the Software for non-commercial purposes.
+- Modify, adapt, and develop the Software for non-commercial purposes.
+- Share and redistribute the Original Work and Derivative Works, subject to the conditions of this License.
+
+No rights are granted beyond those expressly stated in this License.
+
+3. COMMERCIAL USE REQUIRES PRIOR WRITTEN PERMISSION
+
+Commercial Use is prohibited unless the Licensor has granted prior written permission.
+
+This restriction applies to both the Original Work and all Derivative Works, to the extent the relevant material is owned by or controlled by the Licensor and subject to this License.
+
+Without prior written permission, you may not:
+- Sell or commercially license the Software or a Derivative Work.
+- Incorporate the Software or a Derivative Work into a commercial product or service.
+- Offer commercial services based on the Software.
+- Use the Software or a Derivative Work to obtain a direct or indirect business advantage.
+- Authorize another party to undertake any of the above activities.
+
+A separate written commercial license or agreement may be issued by the Licensor, specifying the permitted scope, duration, conditions, and any applicable fees. The absence of a response from the Licensor does not constitute permission.
+
+4. REDISTRIBUTION AND DERIVATIVE WORKS
+
+You may distribute the Original Work or a Derivative Work for non-commercial purposes only if:
+1. This License is included with the distribution.
+2. The original copyright notice and attribution to PQCryptoLab are retained.
+3. The source of the Original Work is clearly identified.
+4. All modifications are clearly documented.
+5. The distributed Derivative Work is made available under this same License.
+6. No additional terms are imposed that remove or weaken the restrictions of this License.
+
+You may not relicense the Original Work or a Derivative Work under a license that permits Commercial Use without the Licensor's prior written permission. This clause does not change the license terms of separately licensed third-party components.
+
+5. ATTRIBUTION AND PROJECT IDENTITY
+
+All public distributions, publications, and substantial uses of the Software must acknowledge PQCryptoLab as the origin of the Original Work.
+
+The following attribution should be included where reasonably possible:
+
+"Based on or derived from LTC-PQM, an original research project by PQCryptoLab."
+
+You may not imply that your project, organization, product, or services are officially affiliated with, endorsed by, or maintained by PQCryptoLab unless separately authorized in writing.
+
+This License does not grant permission to use PQCryptoLab trademarks, logos, or branding except for factual attribution.
+
+6. CONTRIBUTIONS
+
+Unless a separate written agreement states otherwise, contributions submitted for inclusion in the Software must be provided under terms compatible with this License. Contributors remain responsible for ensuring that they have the legal right to submit their contributions.
+
+Submitting a contribution does not automatically transfer copyright ownership to PQCryptoLab or the Licensor. The copyright in each contribution remains with its respective holder unless separately agreed in writing.
+
+7. THIRD-PARTY COMPONENTS
+
+This License applies only to material for which the Licensor has the legal right to grant these permissions and restrictions. Third-party libraries, dependencies, tools, and other separately licensed materials remain subject to their respective licenses. Nothing in this License overrides or restricts rights granted by applicable third-party licenses.
+
+8. INTELLECTUAL PROPERTY AND PATENT RIGHTS
+
+No patent license or other intellectual property rights are granted except for the limited copyright permissions expressly stated in this License or separately granted in writing. All rights not expressly granted are reserved by the Licensor or their respective rights holders.
+
+9. TERMINATION
+
+Any violation of this License automatically terminates the permissions granted to the violating party, subject to applicable law. Where permitted by applicable law, permissions may be reinstated if the violation is corrected and the Licensor confirms reinstatement in writing. Termination does not eliminate any liability arising from prior violations.
+
+10. DISCLAIMER OF WARRANTY
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, TITLE, OR NON-INFRINGEMENT.
+
+THE LICENSOR DOES NOT WARRANT THAT THE SOFTWARE IS SECURE, ERROR-FREE, PRODUCTION-READY, OR SUITABLE FOR ANY PARTICULAR PURPOSE.
+
+11. LIMITATION OF LIABILITY
+
+TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, THE LICENSOR SHALL NOT BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY ARISING FROM THE USE OF, INABILITY TO USE, MODIFICATION, DISTRIBUTION, OR OTHER DEALINGS WITH THE SOFTWARE.
+
+12. GOVERNING LAW AND JURISDICTION
+
+The governing law and jurisdiction applicable to this License shall be determined by a separate written agreement or, in the absence of such an agreement, by the applicable rules of law.
+
+13. CONTACT AND COMMERCIAL LICENSING
+
+Requests for commercial licensing, permissions, partnerships, or other authorized commercial use must be submitted to:
+
+PQCryptoLab
+Ganyecz Gabor
+Email: ganyecz6@gmail.com
+
+No commercial permission is valid unless expressly granted in writing by the copyright holder.
+
+14. ENTIRE LICENSE
+
+This License constitutes the terms under which the Software is made available by the Licensor. If any provision is found unenforceable, the remaining provisions shall remain in effect to the extent permitted by applicable law.
+
+End of License.
